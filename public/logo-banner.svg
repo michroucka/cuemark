@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2500 1500">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: #f8f8fc;
+      }
+
+      .cls-6 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-6, .cls-7 {
+        opacity: .71;
+      }
+
+      .cls-8 {
+        fill: #1a1b3b;
+      }
+
+      .cls-2 {
+        letter-spacing: .02em;
+      }
+
+      .cls-9 {
+        letter-spacing: .08em;
+      }
+
+      .cls-10 {
+        fill: #1e1e1e;
+      }
+
+      .cls-11 {
+        opacity: .73;
+      }
+
+      .cls-12 {
+        letter-spacing: .07em;
+      }
+
+      .cls-13 {
+        letter-spacing: .11em;
+      }
+
+      .cls-3 {
+        letter-spacing: .02em;
+      }
+
+      .cls-14 {
+        filter: url(#outer-glow-1);
+      }
+
+      .cls-7 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-4 {
+        letter-spacing: .03em;
+      }
+
+      .cls-15 {
+        letter-spacing: .1em;
+      }
+
+      .cls-16 {
+        fill: #ed48c3;
+        letter-spacing: .02em;
+      }
+
+      .cls-17 {
+        font-family: Unbounded-Bold, Unbounded;
+        font-size: 283.14px;
+        font-variation-settings: 'wght' 700;
+        font-weight: 700;
+      }
+
+      .cls-18 {
+        letter-spacing: .08em;
+      }
+
+      .cls-19 {
+        letter-spacing: .07em;
+      }
+
+      .cls-20 {
+        fill: #8f91a2;
+        font-family: Unbounded-Light, Unbounded;
+        font-size: 75.76px;
+        font-variation-settings: 'wght' 300;
+        font-weight: 300;
+      }
+
+      .cls-21 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-22 {
+        letter-spacing: .08em;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="1144.34" cy="1174.47" fx="35.13" fy="1995.39" r="1418.86" gradientTransform="translate(6.04 -.86)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ed48c3"/>
+      <stop offset=".16" stop-color="#d441b0" stop-opacity=".86"/>
+      <stop offset=".53" stop-color="#972f81" stop-opacity=".49"/>
+      <stop offset=".98" stop-color="#461943" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="1979.26" cy="-169.03" fx="2121.47" fy="-360.38" r="2219.06" gradientTransform="translate(6.04 -.86)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8b10"/>
+      <stop offset=".1" stop-color="#e67b16" stop-opacity=".87"/>
+      <stop offset=".33" stop-color="#a65428" stop-opacity=".52"/>
+      <stop offset=".65" stop-color="#461943" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="outer-glow-1" x="395.04" y="494.61" width="1710" height="511" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="15"/>
+      <feFlood flood-color="#231f20" flood-opacity=".5"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient" x1="494.74" y1="615.22" x2="827.98" y2="912.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5891f"/>
+      <stop offset="0" stop-color="#ff8b10"/>
+      <stop offset="1" stop-color="#ed48c3"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-10" width="2500" height="1500"/>
+  <g id="Logo_Banner" data-name="Logo Banner">
+    <g id="BG">
+      <rect class="cls-8" width="2500" height="1500"/>
+      <g class="cls-11">
+        <rect class="cls-7" width="2500" height="1500"/>
+        <rect class="cls-6" width="2500" height="1500"/>
+      </g>
+    </g>
+    <g id="Logo-2" data-name="Logo" class="cls-14">
+      <g id="Clapper">
+        <path class="cls-21" d="M563.95,761.36h297.93s.07-.03.07-.07v-30.36c0-29.87-24.21-54.09-54.09-54.09h-305.84l353.53-62.34-5.27-29.91c-5.19-29.42-33.24-49.06-62.66-43.87l-302.26,53.3c-25.85,4.56-44.69,27.02-44.69,53.26v149.6c0,29.87,24.21,54.09,54.09,54.09h243.91c6.58,0,12.36,4.96,12.75,11.53.43,7.13-5.23,13.06-12.27,13.06h-298.41s-.07.03-.07.07v30.36c0,29.87,24.21,54.09,54.09,54.09h313.11c29.87,0,54.09-24.21,54.09-54.09v-65.96c0-29.87-24.21-54.09-54.09-54.09h-244.39c-7.04,0-12.7-5.92-12.27-13.06.4-6.57,6.17-11.53,12.75-11.53ZM759.99,555.83l37.35,57.91-50.02,9.6-37.35-57.91,50.02-9.6ZM656.25,574.91l37.35,57.91-50.02,9.6-37.35-57.91,50.02-9.6ZM552.51,594.26l37.35,57.91-50.02,9.6-37.35-57.91,50.02-9.6Z"/>
+      </g>
+      <g id="Text">
+        <text class="cls-17" transform="translate(937.56 816.66)"><tspan class="cls-2" x="0" y="0">S</tspan><tspan class="cls-4" x="244.63" y="0">l</tspan><tspan class="cls-16" x="341.46" y="0">a</tspan><tspan class="cls-1" x="582.4" y="0">t</tspan><tspan class="cls-3" x="755.12" y="0">e</tspan><tspan class="cls-5" x="969.17" y="0">r</tspan></text>
+        <text class="cls-20" transform="translate(947.79 938.42)"><tspan class="cls-13" x="0" y="0">M</tspan><tspan class="cls-22" x="95.46" y="0">O</tspan><tspan class="cls-13" x="172.43" y="0">VIE </tspan><tspan class="cls-19" x="371.15" y="0">&amp;</tspan><tspan class="cls-18" x="440.54" y="0"> </tspan><tspan class="cls-13" x="467.36" y="0">T</tspan><tspan class="cls-12" x="534.18" y="0">V</tspan><tspan class="cls-9" x="605.02" y="0"> </tspan><tspan class="cls-13" x="631.84" y="0">T</tspan><tspan class="cls-15" x="698.66" y="0">R</tspan><tspan class="cls-22" x="765.86" y="0">A</tspan><tspan class="cls-13" x="837.6" y="0">CKER</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

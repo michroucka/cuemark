@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Logo_Icon" data-name="Logo Icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="4.21" y1="5.85" x2="29.31" y2="28.23" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5891f"/>
+      <stop offset="0" stop-color="#ff8b10"/>
+      <stop offset="1" stop-color="#ed48c3"/>
+    </linearGradient>
+  </defs>
+  <g id="Clapper">
+    <path class="cls-1" d="M9.42,16.86h22.44s0,0,0,0v-2.29c0-2.25-1.82-4.07-4.07-4.07H4.76l26.62-4.69-.4-2.25c-.39-2.22-2.5-3.69-4.72-3.3L3.5,4.26C1.56,4.6.14,6.29.14,8.27v11.27c0,2.25,1.82,4.07,4.07,4.07h18.37c.5,0,.93.37.96.87.03.54-.39.98-.92.98H.14s0,0,0,0v2.29c0,2.25,1.82,4.07,4.07,4.07h23.58c2.25,0,4.07-1.82,4.07-4.07v-4.97c0-2.25-1.82-4.07-4.07-4.07H9.39c-.53,0-.96-.45-.92-.98.03-.49.46-.87.96-.87ZM24.18,1.38l2.81,4.36-3.77.72-2.81-4.36,3.77-.72ZM16.37,2.82l2.81,4.36-3.77.72-2.81-4.36,3.77-.72ZM8.56,4.27l2.81,4.36-3.77.72-2.81-4.36,3.77-.72Z"/>
+  </g>
+</svg>
