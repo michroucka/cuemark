@@ -74,7 +74,7 @@ dostal do stavu „používám to každý den“.
    1–10 a doplní se datum konce.
 4. **Pokračování seriálu.** Seriál mám dokoukaný. O rok později TMDB oznámí datum nové
    sezóny. Dostanu upozornění, že je známé datum, týden předem připomínku a v den
-   premiéry upozornění, že sezóna začíná.
+   premiéry upozornění, že sezóna začíná. Seriál se ten den sám přesune do „watching“.
 5. **Titul v plánu.** Dám si do „plan to watch“ film, který vyjde v kinech příští rok.
    Týden před českou premiérou a v den premiéry dostanu upozornění.
 6. **Posunuté datum.** Premiéra, o které už jsem dostal upozornění, se posune. Dostanu
@@ -111,7 +111,8 @@ dostal do stavu „používám to každý den“.
 
 ### 7.4 Dashboard
 
-- Rozkoukané seriály s další epizodou k zhlédnutí.
+- Rozkoukané seriály s další epizodou k zhlédnutí. Seriál, který zatím nemá vydanou
+  další epizodu, se v tomto přehledu nezobrazuje (jeho pokračování ukazují nejbližší vydání).
 - Nejbližší vydání titulů z knihovny.
 - Nepřečtená upozornění.
 - Rychlé statistiky s odkazem na detail.
@@ -131,9 +132,12 @@ dostal do stavu „používám to každý den“.
   - u seriálu je nově známé datum další sezóny,
   - sezóna začíná **za 7 dní**,
   - sezóna začíná **dnes**,
-  - film nebo seriál z plánu vychází za 7 dní a dnes (u filmu premiéra v kinech v ČR),
+  - film nebo seriál z plánu vychází za 7 dní a dnes (u filmu premiéra v kinech v ČR;
+    když film české datum premiéry nemá, neupozorňuje se),
   - posunulo se datum, o kterém už uživatel dostal upozornění.
 - Na stejnou událost přijde upozornění **jen jednou**.
+- Seriál ve stavu „completed“ se v den premiéry nové sezóny automaticky přepne do
+  „watching“. Upozornění na premiéru to uvádí (např. „Season 3 starts today, moved to Watching“).
 - **Notifikační centrum** v aplikaci: seznam upozornění, nepřečtená zvýrazněná,
   označení jako přečtené, odkaz na titul.
 
@@ -191,14 +195,10 @@ Tyhle věci jsou vědomě odložené. Pořadí je orientační.
 |---|---|---|
 | Nepřesná nebo chybějící data vydání na TMDB (jen rok, „TBA“, posuny) | Chybějící nebo zbytečná upozornění | Upozorňovat jen na konkrétní datum a hlídat změny. |
 | Anime má na TMDB jiné číslování sezón než na MAL | Matoucí pozice u anime | Anime v MVP jen kvůli upozorněním; import a synchronizace s MAL až později. |
-| Film nemá české datum premiéry | Upozornění nepřijde | Rozhodnout ve spec (viz otevřené otázky). |
+| Film nemá české datum premiéry | Upozornění nepřijde | Vědomě přijato, neupozorňuje se. Volba země později. |
 | Rozsah bobtná | Projekt se nedokončí | Každá nová funkce jde nejdřív do sekce 8. |
 | Limity a dostupnost TMDB API | Pomalé stránky, výpadky kontroly | Řeší spec (cache, lokální uložení dat). |
 
 ## 11. Otevřené otázky
 
-1. Co když film nemá datum premiéry v ČR? Neupozorňovat, nebo použít jinou zemi či datum?
-2. Má se titul ve stavu „completed“ u seriálu, kterému vyjde nová sezóna, automaticky
-   vrátit do „watching“, nebo jen upozornit?
-3. Jak přesně počítat „další epizodu“ na dashboardu u seriálu, který ještě nemá vydané
-   další epizody?
+Zatím žádné.
