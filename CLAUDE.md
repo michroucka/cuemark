@@ -20,6 +20,12 @@ v backendu, REST API, testování, CI/CD a Docker/deploy. Proto aplikační kód
 - **Dokumenty** (PRD, technická spec, rozhodnutí) patří do `docs/` a AI je psát smí.
 - **Datový model** navrhuje autor sám; AI ho rozebírá a klade otázky.
 
+## Git workflow
+
+- Do `main` se nikdy necommituje ani nepushuje přímo. Každá změna jde přes vlastní větev
+  a pull request, merge do `main` až z PR.
+- Každá větev vychází z aktuálního `origin/main`.
+
 ## Komunikace
 
 - Česky, neformálně.
