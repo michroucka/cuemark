@@ -1,0 +1,51 @@
+/* Cuemark design tokens – paleta Soumrak, dark-first */
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Figtree:wght@400;600&display=swap');
+
+:root {
+  --cm-midnight: #0E0B1E;
+  --cm-peach: #FFB38A;
+  --cm-rose: #D9487A;
+  --cm-mist: #F3EEF8;
+  --cm-lavender: #B9B3CF;
+
+  --bg: var(--cm-midnight);
+  --surface: #1B1631;
+  --raised: #241D3F;
+  --line: #2F2747;
+  --fg: var(--cm-mist);
+  --muted: var(--cm-lavender);
+  --primary: var(--cm-peach);
+  --on-primary: var(--cm-midnight);
+  --accent: var(--cm-rose);
+
+  --font-display: 'Unbounded', system-ui, sans-serif;
+  --font-body: 'Figtree', system-ui, sans-serif;
+  --tracking-logo: 0.02em;
+  --tracking-label: 0.08em;
+
+  /* major third (1.25) from 16 px */
+  --text-xs: 0.8rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.563rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-4xl: 3.052rem;
+  --text-5xl: 3.815rem;
+
+  color-scheme: dark;
+}
+
+/* Peach fails on light backgrounds (1.7:1), so light mode has its own darker primary */
+:root[data-theme="light"] {
+  --bg: #F7F4FB;
+  --surface: #FFFFFF;
+  --raised: #EFEAF6;
+  --line: #DED7EA;
+  --fg: #17122B;
+  --muted: #5D5675;
+  --primary: #A84A17;
+  --on-primary: #FFFFFF;
+  --accent: #C23366;
+  color-scheme: light;
+}

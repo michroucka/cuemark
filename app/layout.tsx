@@ -1,28 +1,24 @@
 // For adding custom fonts with other frameworks, see:
 // https://tailwindcss.com/docs/font-family
 import type { Metadata } from "next";
-import { Montserrat, Fraunces, Space_Mono } from "next/font/google";
+import { Figtree, Unbounded } from "next/font/google";
 import "./globals.css";
 import {ReactNode} from "react";
 
-const fontSans = Montserrat({
-  subsets: ["latin"],
-  variable: "--font-sans",
+const fontBody = Figtree({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "600"],
+  variable: "--font-figtree",
 });
 
-const fontSerif = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-serif",
-});
-
-const fontMono = Space_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  weight: ["400", "700"],
+const fontDisplay = Unbounded({
+  subsets: ["latin", "latin-ext"],
+  weight: ["600"],
+  variable: "--font-unbounded",
 });
 
 export const metadata: Metadata = {
-  title: "Slater — Film & TV Tracker",
+  title: "Cuemark – Film & TV Tracker",
   description: "Track, rate and organize the movies and shows you watch.",
 };
 
@@ -32,8 +28,8 @@ export default function RootLayout({
   children: ReactNode;
 }>) {
   return (
-      <html lang="en" className="dark">
-        <body className={`${fontSans.variable} ${fontSerif.variable} ${fontMono.variable} antialiased`}>
+      <html lang="en" className={`dark ${fontBody.variable} ${fontDisplay.variable}`}>
+        <body className="antialiased">
           {children}
         </body>
       </html>
